@@ -38,13 +38,19 @@
         <nav class="nav-container">
             <a href="#hero" class="nav-logo">JF<span class="accent">.</span></a>
             <ul class="nav-links">
-                <li><a href="#about">Sobre Mí</a></li>
-                <li><a href="#experience">Experiencia</a></li>
-                <li><a href="#projects">Proyectos</a></li>
-                <li><a href="#skills">Habilidades</a></li>
-                <li><a href="#education">Formación</a></li>
-                <li><a href="#contact">Contacto</a></li>
+                <li><a href="#about" data-i18n="nav.about">Sobre Mí</a></li>
+                <li><a href="#experience" data-i18n="nav.experience">Experiencia</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+                <li><a href="#skills" data-i18n="nav.skills">Habilidades</a></li>
+                <li><a href="#education" data-i18n="nav.education">Formación</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
             </ul>
+            <!-- Language Switcher -->
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="es" aria-label="Español">ES</button>
+                <span class="lang-divider">|</span>
+                <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+            </div>
             <button class="nav-toggle" aria-label="Toggle navigation">
                 <span></span>
                 <span></span>
@@ -58,15 +64,15 @@
         <section id="hero" class="hero">
             <div class="hero-content">
                 <div class="hero-text">
-                    <p class="hero-greeting">¡Hola! Soy</p>
+                    <p class="hero-greeting" data-i18n="hero.greeting">¡Hola! Soy</p>
                     <h1 class="hero-name">Juan Felipe <span class="accent">Franco Tamayo</span></h1>
-                    <h2 class="hero-title">Ingeniero de Software</h2>
-                    <p class="hero-description">
+                    <h2 class="hero-title" data-i18n="hero.title">Ingeniero de Software</h2>
+                    <p class="hero-description" data-i18n="hero.description">
                         Especializado en desarrollo de APIs REST, arquitectura AWS y optimización de rendimiento.
                     </p>
                     <div class="hero-cta">
-                        <a href="#contact" class="btn btn-primary">Contáctame</a>
-                        <a href="#projects" class="btn btn-secondary">Ver Proyectos</a>
+                        <a href="#contact" class="btn btn-primary" data-i18n="hero.cta.contact">Contáctame</a>
+                        <a href="#projects" class="btn btn-secondary" data-i18n="hero.cta.projects">Ver Proyectos</a>
                     </div>
                 </div>
                 <div class="hero-image">
@@ -85,15 +91,15 @@
         <!-- About Section -->
         <section id="about" class="about">
             <div class="container">
-                <h2 class="section-title">Sobre <span class="accent">Mí</span></h2>
+                <h2 class="section-title" data-i18n="about.title">Sobre <span class="accent">Mí</span></h2>
                 <div class="about-content">
                     <div class="about-text">
-                        <p>
+                        <p data-i18n="about.paragraph1">
                             Ingeniero de software con más de tres años de experiencia en el desarrollo de aplicaciones y
                             sistemas. Especializado en backend y diseño de sistemas, con sólidos conocimientos en
                             programación funcional y orientada a objetos utilizando Java, Python y JavaScript.
                         </p>
-                        <p>
+                        <p data-i18n="about.paragraph2">
                             Experiencia en desarrollo de APIs REST, contenedorización con Docker, orquestación con
                             Kubernetes y trabajo en entornos Linux. He participado en proyectos de distintos tamaños,
                             incluyendo equipos internacionales, resolviendo problemas técnicos complejos y desarrollando
@@ -103,15 +109,15 @@
                     <div class="about-stats">
                         <div class="stat-card">
                             <span class="stat-number">+3</span>
-                            <span class="stat-label">Años de experiencia</span>
+                            <span class="stat-label" data-i18n="about.stats.years">Años de experiencia</span>
                         </div>
                         <div class="stat-card">
                             <span class="stat-number">B1</span>
-                            <span class="stat-label">Inglés conversacional</span>
+                            <span class="stat-label" data-i18n="about.stats.english">Inglés conversacional</span>
                         </div>
                         <div class="stat-card">
                             <span class="stat-number">API</span>
-                            <span class="stat-label">REST & Microservicios</span>
+                            <span class="stat-label" data-i18n="about.stats.api">REST & Microservicios</span>
                         </div>
                     </div>
                 </div>
@@ -121,7 +127,8 @@
         <!-- Experience Section -->
         <section id="experience" class="experience">
             <div class="container">
-                <h2 class="section-title">Experiencia <span class="accent">Laboral</span></h2>
+                <h2 class="section-title" data-i18n="experience.title">Experiencia <span class="accent">Laboral</span>
+                </h2>
                 <div class="timeline">
                     <div class="timeline-item">
                         <div class="timeline-marker"></div>
@@ -129,26 +136,28 @@
                             <div class="timeline-header">
                                 <h3 class="timeline-title">Junior Software Developer</h3>
                                 <span class="timeline-company">BetterWay Devs</span>
-                                <span class="timeline-location">Estados Unidos (Remoto)</span>
-                                <span class="timeline-date">Julio 2025 - Presente</span>
+                                <span class="timeline-location" data-i18n="experience.job1.location">Estados Unidos
+                                    (Remoto)</span>
+                                <span class="timeline-date" data-i18n="experience.job1.date">Julio 2025 -
+                                    Presente</span>
                             </div>
                             <ul class="timeline-achievements">
-                                <li>
+                                <li data-i18n="experience.job1.achievement1">
                                     <strong>Optimización de Rendimiento:</strong> Reduje los tiempos de respuesta de
                                     consultas críticas en un 99% (de 18s a 0.1s) mediante la optimización de filtros
                                     avanzados y lógica de paginación.
                                 </li>
-                                <li>
+                                <li data-i18n="experience.job1.achievement2">
                                     <strong>Automatización de Procesos:</strong> Transformé flujos operativos de días a
                                     solo horas, implementando ejecuciones programadas y sincronización automática de
                                     datos.
                                 </li>
-                                <li>
+                                <li data-i18n="experience.job1.achievement3">
                                     <strong>Arquitectura AWS:</strong> Desarrollé APIs REST escalables con AWS Lambda y
                                     orquesté procesos asíncronos mediante SQS, mejorando la resiliencia y el
                                     desacoplamiento del sistema.
                                 </li>
-                                <li>
+                                <li data-i18n="experience.job1.achievement4">
                                     <strong>Integraciones y Monitoreo:</strong> Lideré la integración de APIs externas
                                     con manejo robusto de errores y aseguré la estabilidad en producción mediante
                                     monitoreo proactivo y documentación técnica.
@@ -163,7 +172,7 @@
         <!-- Projects Section -->
         <section id="projects" class="projects">
             <div class="container">
-                <h2 class="section-title">Mis <span class="accent">Proyectos</span></h2>
+                <h2 class="section-title" data-i18n="projects.title">Mis <span class="accent">Proyectos</span></h2>
                 <div class="projects-grid">
                     <!-- Project Card 1 - Unilocal -->
                     <article class="project-card">
@@ -174,7 +183,7 @@
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Unilocal</h3>
-                            <p class="project-description">
+                            <p class="project-description" data-i18n="projects.unilocal.description">
                                 Aplicación móvil Android con mapas y gestión de lugares. Permite a los usuarios explorar
                                 y gestionar ubicaciones de interés.
                             </p>
@@ -185,7 +194,7 @@
                             </div>
                             <div class="project-links">
                                 <a href="https://github.com/pipe0427" target="_blank" rel="noopener noreferrer"
-                                    class="project-link">Ver en GitHub →</a>
+                                    class="project-link" data-i18n="projects.viewGithub">Ver en GitHub →</a>
                             </div>
                         </div>
                     </article>
@@ -199,7 +208,7 @@
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Jardineria API</h3>
-                            <p class="project-description">
+                            <p class="project-description" data-i18n="projects.jardineria.description">
                                 API RESTful para gestión comercial de jardinería. Sistema completo con manejo de
                                 inventario y órdenes.
                             </p>
@@ -210,7 +219,7 @@
                             </div>
                             <div class="project-links">
                                 <a href="https://github.com/pipe0427" target="_blank" rel="noopener noreferrer"
-                                    class="project-link">Ver en GitHub →</a>
+                                    class="project-link" data-i18n="projects.viewGithub">Ver en GitHub →</a>
                             </div>
                         </div>
                     </article>
@@ -223,8 +232,9 @@
                             </div>
                         </div>
                         <div class="project-info">
-                            <h3 class="project-title">Sistema de Reservas Co-working</h3>
-                            <p class="project-description">
+                            <h3 class="project-title" data-i18n="projects.coworking.title">Sistema de Reservas
+                                Co-working</h3>
+                            <p class="project-description" data-i18n="projects.coworking.description">
                                 Aplicación para reservar espacios de trabajo en co-working: oficinas privadas, salas de
                                 reuniones y escritorios individuales.
                             </p>
@@ -235,7 +245,7 @@
                             </div>
                             <div class="project-links">
                                 <a href="https://github.com/pipe0427" target="_blank" rel="noopener noreferrer"
-                                    class="project-link">Ver en GitHub →</a>
+                                    class="project-link" data-i18n="projects.viewGithub">Ver en GitHub →</a>
                             </div>
                         </div>
                     </article>
@@ -246,10 +256,10 @@
         <!-- Skills Section -->
         <section id="skills" class="skills">
             <div class="container">
-                <h2 class="section-title">Habilidades <span class="accent">Técnicas</span></h2>
+                <h2 class="section-title" data-i18n="skills.title">Habilidades <span class="accent">Técnicas</span></h2>
                 <div class="skills-container">
                     <div class="skill-category">
-                        <h3 class="skill-category-title">Lenguajes & Backend</h3>
+                        <h3 class="skill-category-title" data-i18n="skills.languages">Lenguajes & Backend</h3>
                         <div class="skill-tags">
                             <span class="skill-tag">Java</span>
                             <span class="skill-tag">Python</span>
@@ -258,7 +268,7 @@
                             <span class="skill-tag">Spring Boot</span>
                             <span class="skill-tag">FastAPI</span>
                             <span class="skill-tag">REST APIs</span>
-                            <span class="skill-tag">Microservicios</span>
+                            <span class="skill-tag" data-i18n="skills.microservices">Microservicios</span>
                         </div>
                     </div>
                     <div class="skill-category">
@@ -273,14 +283,14 @@
                         </div>
                     </div>
                     <div class="skill-category">
-                        <h3 class="skill-category-title">Bases de Datos</h3>
+                        <h3 class="skill-category-title" data-i18n="skills.databases">Bases de Datos</h3>
                         <div class="skill-tags">
                             <span class="skill-tag">MySQL</span>
                             <span class="skill-tag">MongoDB</span>
                         </div>
                     </div>
                     <div class="skill-category">
-                        <h3 class="skill-category-title">Herramientas</h3>
+                        <h3 class="skill-category-title" data-i18n="skills.tools">Herramientas</h3>
                         <div class="skill-tags">
                             <span class="skill-tag">Git</span>
                             <span class="skill-tag">GitHub</span>
@@ -296,55 +306,67 @@
         <!-- Education Section -->
         <section id="education" class="education">
             <div class="container">
-                <h2 class="section-title">Formación <span class="accent">Académica</span></h2>
+                <h2 class="section-title" data-i18n="education.title">Formación <span class="accent">Académica</span>
+                </h2>
                 <div class="education-grid">
                     <!-- Educación Universitaria -->
                     <article class="education-card education-featured">
                         <div class="education-icon">🎓</div>
-                        <h3 class="education-title">Ingeniería de Software</h3>
-                        <p class="education-institution">Escuela de Administración y Mercadotecnia (EAM)</p>
-                        <span class="education-date">Febrero 2021 - Noviembre 2025 (Graduado)</span>
+                        <h3 class="education-title" data-i18n="education.software.title">Ingeniería de Software</h3>
+                        <p class="education-institution" data-i18n="education.software.institution">Escuela de
+                            Administración y Mercadotecnia (EAM)</p>
+                        <span class="education-date" data-i18n="education.software.date">Febrero 2021 - Noviembre 2025
+                            (Graduado)</span>
                     </article>
 
                     <article class="education-card education-featured">
                         <div class="education-icon">💻</div>
-                        <h3 class="education-title">Tecnólogo en Desarrollo de Software</h3>
-                        <p class="education-institution">Escuela de Administración y Mercadotecnia (EAM)</p>
-                        <span class="education-date">Febrero 2021 - Noviembre 2024</span>
+                        <h3 class="education-title" data-i18n="education.technologist.title">Tecnólogo en Desarrollo de
+                            Software</h3>
+                        <p class="education-institution" data-i18n="education.technologist.institution">Escuela de
+                            Administración y Mercadotecnia (EAM)</p>
+                        <span class="education-date" data-i18n="education.technologist.date">Febrero 2021 - Noviembre
+                            2024</span>
                     </article>
 
                     <!-- Certificaciones -->
                     <article class="education-card">
                         <div class="education-icon">📊</div>
-                        <h3 class="education-title">Bootcamp Análisis de Datos (159 horas)</h3>
+                        <h3 class="education-title" data-i18n="education.bootcamp.title">Bootcamp Análisis de Datos (159
+                            horas)</h3>
                         <p class="education-institution">MinTIC - Universidad de Antioquia, U. de Caldas & Ubicua
                             Technology</p>
-                        <span class="education-date">Octubre 2025</span>
+                        <span class="education-date" data-i18n="education.bootcamp.date">Octubre 2025</span>
                     </article>
 
                     <article class="education-card">
                         <div class="education-icon">🎓</div>
-                        <h3 class="education-title">Diplomado en Programación en Java</h3>
-                        <p class="education-institution">Politécnico de Colombia</p>
+                        <h3 class="education-title" data-i18n="education.java.title">Diplomado en Programación en Java
+                        </h3>
+                        <p class="education-institution" data-i18n="education.java.institution">Politécnico de Colombia
+                        </p>
                         <span class="education-date">2024</span>
                     </article>
                     <article class="education-card">
                         <div class="education-icon">🐳</div>
-                        <h3 class="education-title">Despliegue de Aplicaciones en Contenedores Docker</h3>
+                        <h3 class="education-title" data-i18n="education.docker.title">Despliegue de Aplicaciones en
+                            Contenedores Docker</h3>
                         <p class="education-institution">SENA</p>
                         <span class="education-date">2024</span>
                     </article>
 
                     <article class="education-card">
                         <div class="education-icon">☕</div>
-                        <h3 class="education-title">Variables y Estructuras de Control POO: Java</h3>
+                        <h3 class="education-title" data-i18n="education.javaOop.title">Variables y Estructuras de
+                            Control POO: Java</h3>
                         <p class="education-institution">SENA</p>
                         <span class="education-date">2024</span>
                     </article>
 
                     <article class="education-card">
                         <div class="education-icon">🐍</div>
-                        <h3 class="education-title">Variables y Estructuras de Control en Python</h3>
+                        <h3 class="education-title" data-i18n="education.python.title">Variables y Estructuras de
+                            Control en Python</h3>
                         <p class="education-institution">SENA</p>
                         <span class="education-date">2024</span>
                     </article>
@@ -355,9 +377,9 @@
         <!-- Contact Section -->
         <section id="contact" class="contact">
             <div class="container">
-                <h2 class="section-title">Contacta <span class="accent">Conmigo</span></h2>
+                <h2 class="section-title" data-i18n="contact.title">Contacta <span class="accent">Conmigo</span></h2>
                 <div class="contact-content">
-                    <p class="contact-text">
+                    <p class="contact-text" data-i18n="contact.text">
                         ¿Tienes un proyecto en mente o quieres colaborar? ¡No dudes en contactarme!
                     </p>
                     <div class="contact-info">
@@ -389,11 +411,201 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Juan Felipe Franco Tamayo. Todos los derechos reservados.</p>
+            <p data-i18n="footer.copyright">&copy; 2025 Juan Felipe Franco Tamayo. Todos los derechos reservados.</p>
         </div>
     </footer>
 
     <script>
+        // =====================================================
+        // INTERNATIONALIZATION (i18n) SYSTEM
+        // =====================================================
+        const translations = {
+            es: {
+                // Navigation
+                'nav.about': 'Sobre Mí',
+                'nav.experience': 'Experiencia',
+                'nav.projects': 'Proyectos',
+                'nav.skills': 'Habilidades',
+                'nav.education': 'Formación',
+                'nav.contact': 'Contacto',
+
+                // Hero Section
+                'hero.greeting': '¡Hola! Soy',
+                'hero.title': 'Ingeniero de Software',
+                'hero.description': 'Especializado en desarrollo de APIs REST, arquitectura AWS y optimización de rendimiento.',
+                'hero.cta.contact': 'Contáctame',
+                'hero.cta.projects': 'Ver Proyectos',
+
+                // About Section
+                'about.title': 'Sobre <span class="accent">Mí</span>',
+                'about.paragraph1': 'Ingeniero de software con más de tres años de experiencia en el desarrollo de aplicaciones y sistemas. Especializado en backend y diseño de sistemas, con sólidos conocimientos en programación funcional y orientada a objetos utilizando Java, Python y JavaScript.',
+                'about.paragraph2': 'Experiencia en desarrollo de APIs REST, contenedorización con Docker, orquestación con Kubernetes y trabajo en entornos Linux. He participado en proyectos de distintos tamaños, incluyendo equipos internacionales, resolviendo problemas técnicos complejos y desarrollando soluciones escalables y eficientes.',
+                'about.stats.years': 'Años de experiencia',
+                'about.stats.english': 'Inglés conversacional',
+                'about.stats.api': 'REST & Microservicios',
+
+                // Experience Section
+                'experience.title': 'Experiencia <span class="accent">Laboral</span>',
+                'experience.job1.location': 'Estados Unidos (Remoto)',
+                'experience.job1.date': 'Julio 2025 - Presente',
+                'experience.job1.achievement1': '<strong>Optimización de Rendimiento:</strong> Reduje los tiempos de respuesta de consultas críticas en un 99% (de 18s a 0.1s) mediante la optimización de filtros avanzados y lógica de paginación.',
+                'experience.job1.achievement2': '<strong>Automatización de Procesos:</strong> Transformé flujos operativos de días a solo horas, implementando ejecuciones programadas y sincronización automática de datos.',
+                'experience.job1.achievement3': '<strong>Arquitectura AWS:</strong> Desarrollé APIs REST escalables con AWS Lambda y orquesté procesos asíncronos mediante SQS, mejorando la resiliencia y el desacoplamiento del sistema.',
+                'experience.job1.achievement4': '<strong>Integraciones y Monitoreo:</strong> Lideré la integración de APIs externas con manejo robusto de errores y aseguré la estabilidad en producción mediante monitoreo proactivo y documentación técnica.',
+
+                // Projects Section
+                'projects.title': 'Mis <span class="accent">Proyectos</span>',
+                'projects.unilocal.description': 'Aplicación móvil Android con mapas y gestión de lugares. Permite a los usuarios explorar y gestionar ubicaciones de interés.',
+                'projects.jardineria.description': 'API RESTful para gestión comercial de jardinería. Sistema completo con manejo de inventario y órdenes.',
+                'projects.coworking.title': 'Sistema de Reservas Co-working',
+                'projects.coworking.description': 'Aplicación para reservar espacios de trabajo en co-working: oficinas privadas, salas de reuniones y escritorios individuales.',
+                'projects.viewGithub': 'Ver en GitHub →',
+
+                // Skills Section
+                'skills.title': 'Habilidades <span class="accent">Técnicas</span>',
+                'skills.languages': 'Lenguajes & Backend',
+                'skills.databases': 'Bases de Datos',
+                'skills.tools': 'Herramientas',
+                'skills.microservices': 'Microservicios',
+
+                // Education Section
+                'education.title': 'Formación <span class="accent">Académica</span>',
+                'education.software.title': 'Ingeniería de Software',
+                'education.software.institution': 'Escuela de Administración y Mercadotecnia (EAM)',
+                'education.software.date': 'Febrero 2021 - Noviembre 2025 (Graduado)',
+                'education.technologist.title': 'Tecnólogo en Desarrollo de Software',
+                'education.technologist.institution': 'Escuela de Administración y Mercadotecnia (EAM)',
+                'education.technologist.date': 'Febrero 2021 - Noviembre 2024',
+                'education.bootcamp.title': 'Bootcamp Análisis de Datos (159 horas)',
+                'education.bootcamp.date': 'Octubre 2025',
+                'education.java.title': 'Diplomado en Programación en Java',
+                'education.java.institution': 'Politécnico de Colombia',
+                'education.docker.title': 'Despliegue de Aplicaciones en Contenedores Docker',
+                'education.javaOop.title': 'Variables y Estructuras de Control POO: Java',
+                'education.python.title': 'Variables y Estructuras de Control en Python',
+
+                // Contact Section
+                'contact.title': 'Contacta <span class="accent">Conmigo</span>',
+                'contact.text': '¿Tienes un proyecto en mente o quieres colaborar? ¡No dudes en contactarme!',
+
+                // Footer
+                'footer.copyright': '© 2025 Juan Felipe Franco Tamayo. Todos los derechos reservados.'
+            },
+            en: {
+                // Navigation
+                'nav.about': 'About Me',
+                'nav.experience': 'Experience',
+                'nav.projects': 'Projects',
+                'nav.skills': 'Skills',
+                'nav.education': 'Education',
+                'nav.contact': 'Contact',
+
+                // Hero Section
+                'hero.greeting': 'Hi! I\'m',
+                'hero.title': 'Software Engineer',
+                'hero.description': 'Specialized in REST API development, AWS architecture, and performance optimization.',
+                'hero.cta.contact': 'Contact Me',
+                'hero.cta.projects': 'View Projects',
+
+                // About Section
+                'about.title': 'About <span class="accent">Me</span>',
+                'about.paragraph1': 'Software engineer with over three years of experience in application and systems development. Specialized in backend and system design, with solid knowledge in functional and object-oriented programming using Java, Python, and JavaScript.',
+                'about.paragraph2': 'Experience in REST API development, containerization with Docker, orchestration with Kubernetes, and working in Linux environments. I have participated in projects of various sizes, including international teams, solving complex technical problems and developing scalable and efficient solutions.',
+                'about.stats.years': 'Years of experience',
+                'about.stats.english': 'Conversational English',
+                'about.stats.api': 'REST & Microservices',
+
+                // Experience Section
+                'experience.title': 'Work <span class="accent">Experience</span>',
+                'experience.job1.location': 'United States (Remote)',
+                'experience.job1.date': 'July 2025 - Present',
+                'experience.job1.achievement1': '<strong>Performance Optimization:</strong> Reduced response times for critical queries by 99% (from 18s to 0.1s) through advanced filter optimization and pagination logic.',
+                'experience.job1.achievement2': '<strong>Process Automation:</strong> Transformed operational workflows from days to just hours by implementing scheduled executions and automatic data synchronization.',
+                'experience.job1.achievement3': '<strong>AWS Architecture:</strong> Developed scalable REST APIs with AWS Lambda and orchestrated asynchronous processes via SQS, improving system resilience and decoupling.',
+                'experience.job1.achievement4': '<strong>Integrations and Monitoring:</strong> Led the integration of external APIs with robust error handling and ensured production stability through proactive monitoring and technical documentation.',
+
+                // Projects Section
+                'projects.title': 'My <span class="accent">Projects</span>',
+                'projects.unilocal.description': 'Android mobile application with maps and location management. Allows users to explore and manage points of interest.',
+                'projects.jardineria.description': 'RESTful API for commercial gardening management. Complete system with inventory and order management.',
+                'projects.coworking.title': 'Co-working Reservation System',
+                'projects.coworking.description': 'Application for booking co-working spaces: private offices, meeting rooms, and individual desks.',
+                'projects.viewGithub': 'View on GitHub →',
+
+                // Skills Section
+                'skills.title': 'Technical <span class="accent">Skills</span>',
+                'skills.languages': 'Languages & Backend',
+                'skills.databases': 'Databases',
+                'skills.tools': 'Tools',
+                'skills.microservices': 'Microservices',
+
+                // Education Section
+                'education.title': 'Academic <span class="accent">Background</span>',
+                'education.software.title': 'Software Engineering',
+                'education.software.institution': 'School of Administration and Marketing (EAM)',
+                'education.software.date': 'February 2021 - November 2025 (Graduated)',
+                'education.technologist.title': 'Software Development Technologist',
+                'education.technologist.institution': 'School of Administration and Marketing (EAM)',
+                'education.technologist.date': 'February 2021 - November 2024',
+                'education.bootcamp.title': 'Data Analysis Bootcamp (159 hours)',
+                'education.bootcamp.date': 'October 2025',
+                'education.java.title': 'Java Programming Diploma',
+                'education.java.institution': 'Polytechnic of Colombia',
+                'education.docker.title': 'Docker Container Application Deployment',
+                'education.javaOop.title': 'Variables and Control Structures in OOP: Java',
+                'education.python.title': 'Variables and Control Structures in Python',
+
+                // Contact Section
+                'contact.title': 'Contact <span class="accent">Me</span>',
+                'contact.text': 'Have a project in mind or want to collaborate? Don\'t hesitate to reach out!',
+
+                // Footer
+                'footer.copyright': '© 2025 Juan Felipe Franco Tamayo. All rights reserved.'
+            }
+        };
+
+        // Current language (default: Spanish, or load from localStorage)
+        let currentLang = localStorage.getItem('portfolio-lang') || 'es';
+
+        // Apply translations to all elements with data-i18n attribute
+        function applyTranslations(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            // Update html lang attribute
+            document.documentElement.lang = lang;
+
+            // Update active button state
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+
+            // Save preference to localStorage
+            localStorage.setItem('portfolio-lang', lang);
+            currentLang = lang;
+        }
+
+        // Language switcher event listeners
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const lang = btn.dataset.lang;
+                if (lang !== currentLang) {
+                    applyTranslations(lang);
+                }
+            });
+        });
+
+        // Apply saved language on page load
+        applyTranslations(currentLang);
+
+        // =====================================================
+        // NAVIGATION FUNCTIONALITY
+        // =====================================================
+
         // Mobile navigation toggle
         const navToggle = document.querySelector('.nav-toggle');
         const navLinks = document.querySelector('.nav-links');
@@ -434,6 +646,10 @@
                 navbar.classList.remove('scrolled');
             }
         });
+
+        // =====================================================
+        // ANIMATIONS
+        // =====================================================
 
         // Intersection Observer for animations
         const observerOptions = {

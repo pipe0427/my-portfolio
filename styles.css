@@ -224,6 +224,41 @@ body {
     transform: rotate(-45deg) translate(5px, -5px);
 }
 
+/* Language Switcher */
+.lang-switcher {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    margin-left: var(--spacing-lg);
+}
+
+.lang-btn {
+    background: transparent;
+    border: none;
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    cursor: pointer;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-fast);
+    font-family: var(--font-family);
+}
+
+.lang-btn:hover {
+    color: var(--color-primary);
+}
+
+.lang-btn.active {
+    color: var(--color-primary);
+    background: rgba(0, 217, 255, 0.1);
+}
+
+.lang-divider {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
 /* ===== Hero Section ===== */
 .hero {
     min-height: 100vh;
